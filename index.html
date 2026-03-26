@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>武汉云晟互娱科技业务介绍</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", 微软雅黑, sans-serif;
+        }
+        body {
+            background-color: #fff;
+            color: #333;
+            line-height: 1.6;
+        }
+        /* 页面容器，模拟PPT页面尺寸 */
+        .ppt-page {
+            width: 100%;
+            min-height: 100vh;
+            padding: 50px 80px;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        /* 标题样式 */
+        h1 {
+            font-size: 48px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        h2 {
+            font-size: 36px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        h3 {
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+        h4 {
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+        /* 封面页样式 */
+        .cover-page {
+            text-align: center;
+            justify-content: center;
+        }
+        .cover-slogan {
+            font-size: 24px;
+            color: #666;
+            margin: 15px 0;
+        }
+        .cover-subtitle {
+            font-size: 20px;
+            color: #888;
+        }
+        /* 目录页样式 */
+        .catalog-list {
+            list-style: none;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .catalog-list li {
+            font-size: 24px;
+            padding: 15px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .catalog-list li span {
+            display: inline-block;
+            width: 40px;
+            font-weight: bold;
+        }
+        /* 内容卡片/列表 */
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+        .content-card {
+            padding: 25px;
+            border: 1px solid #eee;
+            border-radius: 8px;
+        }
+        .content-list {
+            list-style: none;
+            margin: 20px 0;
+        }
+        .content-list li {
+            font-size: 18px;
+            padding: 12px 0;
+            padding-left: 25px;
+            position: relative;
+        }
+        .content-list li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #333;
+            font-weight: bold;
+        }
+        /* 合作模式样式 */
+        .cooperation-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin: 30px 0;
+        }
+        .cooperation-card {
+            padding: 30px;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .cooperation-price {
+            font-size: 32px;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+        /* 案例样式 */
+        .case-card {
+            padding: 25px;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        .case-tag {
+            display: inline-block;
+            padding: 4px 12px;
+            background: #f5f5f5;
+            border-radius: 4px;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        .case-data {
+            font-size: 16px;
+            color: #666;
+            margin-top: 10px;
+        }
+        /* 联系我们样式 */
+        .contact-info {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .contact-info p {
+            font-size: 20px;
+            padding: 15px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .contact-note {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 18px;
+            color: #666;
+        }
+        /* 页脚 */
+        .footer {
+            text-align: center;
+            padding: 30px;
+            color: #888;
+            font-size: 14px;
+        }
+        /* 响应式适配 */
+        @media (max-width: 768px) {
+            .ppt-page {
+                padding: 30px 20px;
+                min-height: auto;
+                padding-top: 50px;
+                padding-bottom: 50px;
+            }
+            h1 {
+                font-size: 32px;
+            }
+            h2 {
+                font-size: 28px;
+            }
+            h3 {
+                font-size: 24px;
+            }
+            .cooperation-grid {
+                grid-template-columns: 1fr;
+            }
+            .catalog-list li {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- PPT第1页：封面 -->
+    <div class="ppt-page cover-page">
+        <h1>云晟科技</h1>
+        <p class="cover-slogan">我们不生产流量，我们只是流量的搬运工</p>
+        <p class="cover-subtitle">专注新媒体运营 · 助力品牌增长</p>
+    </div>
+
+    <!-- PPT第2页：目录 -->
+    <div class="ppt-page">
+        <h2>目录</h2>
+        <ul class="catalog-list">
+            <li><span>01</span>公司简介：我们是谁？</li>
+            <li><span>02</span>核心业务：我们提供什么？</li>
+            <li><span>03</span>服务优势：为什么选择我们？</li>
+            <li><span>04</span>合作模式：如何与我们合作？</li>
+            <li><span>05</span>联系我们：期待与您携手</li>
+        </ul>
+    </div>
+
+    <!-- PPT第3页：公司简介 -->
+    <div class="ppt-page">
+        <h2>公司简介</h2>
+        <h3 style="text-align: center; margin-bottom: 40px;">关于我们：专注新媒体，助力企业增长</h3>
+        <div class="content-grid">
+            <div class="content-card">
+                <h4>公司定位</h4>
+                <p>专业的新媒体运营服务商，深耕抖音、小红书等主流社交平台，专注为客户打造品牌影响力。</p>
+            </div>
+            <div class="content-card">
+                <h4>核心使命</h4>
+                <p>为文旅和运动行业客户提供从0到1的全流程数字化营销解决方案，驱动业务高效增长。</p>
+            </div>
+            <div class="content-card">
+                <h4>团队优势</h4>
+                <p>汇聚经验丰富的运营、内容创作与精准投放团队，以专业能力保障项目落地效果。</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- PPT第4页：核心业务-抖音本地生活 -->
+    <div class="ppt-page">
+        <h2>核心业务</h2>
+        <h3>抖音本地生活一站式运营</h3>
+        <ul class="content-list">
+            <li><strong>账号搭建</strong>：负责账号注册、蓝V认证及主页装修，打造专业品牌形象，奠定运营基础。</li>
+            <li><strong>内容运营</strong>：每月固定产出优质短视频，涵盖选题规划、脚本撰写、专业拍摄与剪辑服务。</li>
+            <li><strong>推广投放</strong>：提供DOU+投放、巨量本地推开户与优化服务，精准触达目标客群，提升曝光。</li>
+            <li><strong>客资管理</strong>：跟进询盘线索，高效转化客户，形成完整的营销闭环，最大化商业价值。</li>
+        </ul>
+    </div>
+
+    <!-- PPT第5页：核心业务-抖音直播带货 -->
+    <div class="ppt-page">
+        <h2>核心业务</h2>
+        <h3>抖音直播带货与活动推广</h3>
+        <ul class="content-list">
+            <li><strong>直播策划</strong>：根据客户需求，制定专属直播主题、详细流程和吸引力优惠策略。</li>
+            <li><strong>直播执行</strong>：提供专业主播、资深场控及运营团队全流程支持，保障直播效果。</li>
+            <li><strong>直播复盘</strong>：深度数据分析，总结经验，持续优化后续直播策略，提升转化。</li>
+        </ul>
+    </div>
+
+    <!-- PPT第6页：核心业务-短视频内容定制 -->
+    <div class="ppt-page">
+        <h2>核心业务</h2>
+        <h3>高品质短视频内容定制</h3>
+        <ul class="content-list">
+            <li><strong>脚本创作</strong>：结合品牌调性和营销目标，撰写吸引人的短视频脚本，精准定位受众。</li>
+            <li><strong>专业拍摄</strong>：配备从事多年专业摄影师与高端设备，把控光影与构图，确保视频画面质感。</li>
+            <li><strong>后期制作</strong>：精细剪辑、专业配音与特效包装，打造符合平台传播规律的爆款短视频。</li>
+        </ul>
+    </div>
+
+    <!-- PPT第7页：核心业务-小红书种草营销 -->
+    <div class="ppt-page">
+        <h2>核心业务</h2>
+        <h3>小红书品牌种草与口碑营销</h3>
+        <ul class="content-list">
+            <li><strong>内容策略：高质量笔记种草</strong>：结合平台特性，深度挖掘产品卖点，打造高质量原创笔记内容，精准触达目标用户，实现品牌高效种草。</li>
+            <li><strong>达人合作：KOL/KOC矩阵营销</strong>：精准筛选并对接运动、文旅等垂直领域的KOL与KOC，利用其影响力扩大品牌声量，建立真实口碑。</li>
+            <li><strong>社区互动：维护品牌形象与粘性</strong>：实时监控评论区动态，积极回复用户反馈，有效管理品牌舆情，提升用户对品牌的信任感与粘性。</li>
+        </ul>
+    </div>
+
+    <!-- PPT第8页：服务优势 -->
+    <div class="ppt-page">
+        <h2>服务优势</h2>
+        <h3 style="text-align: center; margin-bottom: 40px;">为什么选择云晟科技？</h3>
+        <div class="content-grid">
+            <div class="content-card">
+                <h4>全流程体系</h4>
+                <p>从账号搭建到内容运营，再到投放转化，提供一站式服务。</p>
+            </div>
+            <div class="content-card">
+                <h4>结果导向</h4>
+                <p>不只做流量，更关注询盘、留资和最终转化效果。</p>
+            </div>
+            <div class="content-card">
+                <h4>稳定输出</h4>
+                <p>按月固定更新内容，保证账号活跃度和粉丝增长。</p>
+            </div>
+            <div class="content-card">
+                <h4>专业团队</h4>
+                <p>拥有丰富的行业经验和成功案例，为您保驾护航。</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- PPT第9页：合作模式 -->
+    <div class="ppt-page">
+        <h2>合作模式</h2>
+        <h3 style="text-align: center; margin-bottom: 40px;">灵活的合作模式与透明的收费标准</h3>
+        <div class="cooperation-grid">
+            <div class="cooperation-card">
+                <h4>月度合作</h4>
+                <div class="cooperation-price">¥5,000/月</div>
+                <p>提供基础运营服务，适合短期尝试与快速启动需求。</p>
+            </div>
+            <div class="cooperation-card">
+                <h4>季度合作</h4>
+                <div class="cooperation-price">¥10,000/季度</div>
+                <p>提供更全面的服务并保障客资量，性价比更高。</p>
+            </div>
+            <div class="cooperation-card">
+                <h4>定制化方案</h4>
+                <div class="cooperation-price">按需定制</div>
+                <p>根据客户具体需求，提供个性化的定制服务方案。</p>
+            </div>
+        </div>
+        <p style="text-align: center; font-size: 16px; color: #666; margin-top: 20px;">我们承诺：所有收费标准公开透明，无隐形消费，致力于为您提供高性价比的合作体验。</p>
+    </div>
+
+    <!-- PPT第10-11页：合作案例 -->
+    <div class="ppt-page">
+        <h2>合作案例展示</h2>
+        <div class="case-card">
+            <span class="case-tag">运动行业</span>
+            <h3>一练十刻连锁网球馆</h3>
+            <p>品牌利用直播+短视频组合推广策略，精准触达网球人群，活动期间新会员增长超2000人，有效激活了本地私域流量。</p>
+            <p class="case-data">数据来源：合作项目实际运营后台统计数据</p>
+        </div>
+        <div class="case-card">
+            <span class="case-tag">文旅行业</span>
+            <h3>东湖樱花园景区</h3>
+            <p>景区通过抖音全域运营，打造短视频+直播引流模式，实现景区曝光量突破500万，带动门票和团购套餐核销量显著提升65%。</p>
+            <p class="case-data">数据来源：合作项目实际运营后台统计数据</p>
+        </div>
+        <div class="case-card">
+            <span class="case-tag">文旅行业</span>
+            <h3>光谷文旅</h3>
+            <p>官方账号全案运营，累计获赞72.5万，粉丝量19.0万，打造武汉区域头部文旅官方账号，输出区域文旅打卡内容与路线指南。</p>
+        </div>
+        <div class="case-card">
+            <span class="case-tag">运动行业</span>
+            <h3>湖北文旅·武汉冰雪中心</h3>
+            <p>武汉本地大型室内冰雪运动场馆账号运营，累计获赞5.6万，粉丝量4.2万，通过短视频内容与团购推广，精准触达本地运动人群。</p>
+        </div>
+    </div>
+
+    <!-- PPT最后一页：联系我们 -->
+    <div class="ppt-page">
+        <h2>联系我们</h2>
+        <h3 style="text-align: center; margin-bottom: 40px;">期待与您携手，共创增长新机遇</h3>
+        <div class="contact-info">
+            <p><strong>公司地址：</strong>武汉市江夏区光谷世贸中心</p>
+            <p><strong>联系电话：</strong>19720085818</p>
+            <p><strong>电子邮箱：</strong>xltx4632@gmail.com</p>
+        </div>
+        <p class="contact-note">我们致力于为您提供最优质的服务与支持，欢迎随时联系我们探讨合作机会。</p>
+    </div>
+
+    <!-- 页脚 -->
+    <div class="footer">
+        <p>© 2026 武汉云晟互娱科技有限公司 版权所有</p>
+    </div>
+</body>
+</html>
